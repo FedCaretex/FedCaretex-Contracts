@@ -1,17 +1,21 @@
 {
-  "name": "smartwealth_contracts",
+  "name": "fedcaretex-contracts",
   "version": "1.0.0",
-  "main": "index.js",
+  "description": "Smart Contracts AuditTrail Federated Learning on Optimism L2 (TypeScript + Hardhat)",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy-optimism.ts --network localhost",
+    "deploy:optimism-sepolia": "hardhat run scripts/deploy-optimism.ts --network optimismSepolia",
+    "deploy:optimism": "hardhat run scripts/deploy-optimism.ts --network optimismMainnet"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
   "devDependencies": {
     "@nomicfoundation/hardhat-toolbox": "^7.0.0",
     "@openzeppelin/contracts": "^5.6.1",
-    "hardhat": "^3.9.1"
+    "@types/node": "^20.11.0",
+    "hardhat": "^3.9.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0"
   }
 }
